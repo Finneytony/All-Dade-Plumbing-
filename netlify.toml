@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="All Dade Plumbing & Sprinklers - Professional irrigation, sprinkler repair, and well drilling services in Fort Lauderdale, Broward County, and Miami-Dade County. Serving South Florida for 50 years." />
+    <meta name="theme-color" content="#1a4d2e" />
+    <title>Dade Plumbing & Sprinklers | Irrigation & Well Drilling Fort Lauderdale</title>
+    <link rel="icon" type="image/png" href="https://cdn.builder.io/api/v1/image/assets%2F4b572f35792b4326b04dcc971c66af67%2F156e6c0b2c534338a4976dc9c0ada3d3?format=webp&width=800&height=1200" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <script type="module" src="/client/App.tsx"></script>
+  </body>
+</html>
